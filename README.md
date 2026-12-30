@@ -1,2 +1,110 @@
-# Sales-Performance-SQL-Analysis
-SQL analysis of a year of e-commerce orders: category profit, discount impact, returns and repeat customers, with business recommendations.
+# 🛒 Sales Performance & Returns Analysis (SQL)
+
+An end-to-end SQL analysis of a year of orders for a mid-size Indian online retailer, written the way a Business Analyst would hand it to a category or finance team: each query answers one business question, and every result ends in a recommendation.
+
+**Tools:** SQL (CTEs, window functions, CASE logic, views) · **Data:** 4 related tables, 556 orders, 1,065 order lines, 250 customers, Jan–Dec 2025
+
+> The dataset is synthetic and was generated for this case study. It is modelled on common Indian e-commerce patterns: UPI-first payments, a festive peak in October and November, and grocery as a low-margin, high-frequency category.
+
+---
+
+### 📌 Business problem
+
+Leadership wanted to know three things before planning next year:
+1. Which categories actually make money, not just revenue?
+2. How much revenue do returns and cancellations cost, and where?
+3. Are discounts and the festive season worth what they cost in margin?
+
+---
+
+### 🗂 Data model
+
+```mermaid
+erDiagram
+    CUSTOMERS ||--o{ ORDERS : places
+    ORDERS ||--|{ ORDER_ITEMS : contains
+    PRODUCTS ||--o{ ORDER_ITEMS : "sold as"
+    CUSTOMERS { string customer_id PK
+                string city
+                string region
+                string segment }
+    ORDERS { string order_id PK
+             date order_date
+             string channel
+             string payment_method
+             string status }
+    ORDER_ITEMS { string order_id FK
+                  string product_id FK
+                  int quantity
+                  decimal discount_pct }
+    PRODUCTS { string product_id PK
+               string category
+               decimal unit_price
+               decimal unit_cost }
+```
+
+| File | What it holds |
+|---|---|
+| [`schema.sql`](schema.sql) | Table definitions |
+| [`analysis_queries.sql`](analysis_queries.sql) | A reusable view plus 10 business questions |
+| [`data/`](data) | `customers`, `products`, `orders`, `order_items` as CSV |
+
+---
+
+### 📊 Key results
+
+**Headline KPIs (delivered orders)**
+
+| Delivered orders | Net revenue | Gross profit | Gross margin | Avg order value |
+|---|---|---|---|---|
+| 486 | ₹13.2 L | ₹4.43 L | 33.5% | ₹2,719 |
+
+**Category profitability**
+
+| Category | Revenue | Gross profit | Margin | Revenue share |
+|---|---|---|---|---|
+| Fashion | ₹3.88 L | ₹1.65 L | 42.6% | 29.4% |
+| Electronics | ₹4.91 L | ₹1.42 L | 29.0% | 37.2% |
+| Home | ₹2.54 L | ₹1.03 L | 40.5% | 19.2% |
+| Grocery | ₹1.88 L | ₹0.32 L | 17.2% | 14.2% |
+
+**Discount depth vs margin**
+
+| Discount band | Order lines | Margin |
+|---|---|---|
+| 0% | 312 | 39.1% |
+| 1–10% | 338 | 34.0% |
+| 11–20% | 248 | 26.1% |
+| 21%+ | 41 | 16.4% |
+
+**Return rate by payment method**
+
+| Payment | Orders | Return rate |
+|---|---|---|
+| Wallet | 78 | 10.3% |
+| Card | 168 | 9.5% |
+| COD | 71 | 8.5% |
+| UPI | 239 | 6.7% |
+
+---
+
+### 💡 Insights & recommendations
+
+1. **Electronics brings the most revenue but Fashion brings the most profit.** Fashion earns ₹1.65 L at a 42.6% margin against Electronics' ₹1.42 L at 29%. *Recommendation:* shift festive ad spend towards Fashion and Home, and keep Electronics for traffic.
+2. **Deep discounts cost more than half the margin.** Margin falls from 39.1% with no discount to 16.4% above 20% off. *Recommendation:* cap regular discounts at 10% and keep deeper offers for the festive window only.
+3. **Electronics leads the return losses** at ₹58K of returned value, close to the next two categories combined. *Recommendation:* add size and compatibility checks on product pages and review the top returned items.
+4. **The festive peak is real but buys revenue with discounts.** October–December averages ₹1.38 L a month against ₹1.01 L the rest of the year, but the average order value drops from ₹2,758 to ₹2,637.
+5. **Repeat customers drive 85.8% of revenue.** *Recommendation:* a loyalty offer for second orders is cheaper than buying new traffic.
+6. **COD is not the return problem it is assumed to be here.** Wallet and Card orders return more often, so a COD fee would not fix returns.
+
+---
+
+### ▶️ How to run
+
+1. Create the tables with `schema.sql` in MySQL, PostgreSQL or SQLite.
+2. Import each CSV from `data/` into the table with the same name.
+3. Run `analysis_queries.sql` query by query. In PostgreSQL, replace `SUBSTR(order_date, 1, 7)` with `TO_CHAR(order_date, 'YYYY-MM')`.
+
+---
+
+👤 **Premveer Yadav** · Business Analyst · [LinkedIn](https://www.linkedin.com/in/premveeryadavofficial/)
