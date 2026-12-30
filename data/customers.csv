@@ -1,0 +1,251 @@
+customer_id,customer_name,city,region,segment,signup_date
+C0001,Ananya Gupta,Jaipur,North,Corporate,2024-11-08
+C0002,Diya Iyer,Jaipur,North,Consumer,2023-03-28
+C0003,Rahul Gupta,Pune,West,Consumer,2023-04-02
+C0004,Vivaan Reddy,Patna,East,Consumer,2024-06-09
+C0005,Nisha Mehta,Indore,West,Consumer,2023-02-27
+C0006,Pooja Jain,Indore,West,Consumer,2023-10-06
+C0007,Nisha Mehta,Chennai,South,Consumer,2023-07-15
+C0008,Kavya Sharma,Hyderabad,South,Consumer,2023-06-07
+C0009,Rohan Mehta,Hyderabad,South,Small Business,2024-10-05
+C0010,Kabir Das,Mumbai,West,Consumer,2023-04-28
+C0011,Vivaan Jain,Chennai,South,Corporate,2024-09-02
+C0012,Aditya Nair,Hyderabad,South,Consumer,2023-03-21
+C0013,Nisha Gupta,Chennai,South,Consumer,2023-03-20
+C0014,Dev Verma,Hyderabad,South,Corporate,2024-01-21
+C0015,Aman Das,Bengaluru,South,Consumer,2024-06-10
+C0016,Tanvi Jain,Jaipur,North,Small Business,2024-05-12
+C0017,Diya Mehta,Chennai,South,Consumer,2024-07-12
+C0018,Aarav Nair,Patna,East,Consumer,2023-12-02
+C0019,Aarav Reddy,Bengaluru,South,Small Business,2024-04-06
+C0020,Rohan Yadav,Indore,West,Consumer,2024-07-10
+C0021,Meera Gupta,Patna,East,Consumer,2024-10-09
+C0022,Pooja Das,Hyderabad,South,Corporate,2023-07-09
+C0023,Meera Sharma,Jaipur,North,Consumer,2024-06-25
+C0024,Vivaan Sharma,Lucknow,North,Small Business,2023-09-21
+C0025,Sneha Yadav,Jaipur,North,Small Business,2024-01-09
+C0026,Riya Jain,Patna,East,Small Business,2023-01-01
+C0027,Riya Gupta,Pune,West,Consumer,2023-02-18
+C0028,Dev Gupta,Bhopal,West,Corporate,2024-07-25
+C0029,Rohan Reddy,Bengaluru,South,Consumer,2024-04-06
+C0030,Arjun Gupta,Indore,West,Consumer,2024-12-08
+C0031,Pooja Sharma,Hyderabad,South,Consumer,2023-01-20
+C0032,Ishaan Verma,Bengaluru,South,Small Business,2024-01-22
+C0033,Aman Patel,Bhopal,West,Consumer,2023-08-25
+C0034,Sneha Singh,Pune,West,Corporate,2023-08-04
+C0035,Diya Reddy,Indore,West,Consumer,2023-04-18
+C0036,Pooja Verma,Jaipur,North,Consumer,2024-10-12
+C0037,Dev Das,Mumbai,West,Consumer,2024-09-03
+C0038,Meera Reddy,Pune,West,Corporate,2023-06-04
+C0039,Kabir Patel,Mumbai,West,Consumer,2024-05-23
+C0040,Sneha Gupta,Delhi,North,Consumer,2024-11-03
+C0041,Pooja Das,Lucknow,North,Corporate,2023-10-15
+C0042,Ishaan Reddy,Chennai,South,Consumer,2024-02-18
+C0043,Ishaan Jain,Jaipur,North,Consumer,2023-11-19
+C0044,Ananya Reddy,Patna,East,Consumer,2023-03-01
+C0045,Aditya Patel,Hyderabad,South,Small Business,2023-07-13
+C0046,Arjun Gupta,Delhi,North,Small Business,2023-11-04
+C0047,Yash Jain,Bengaluru,South,Small Business,2023-03-23
+C0048,Vivaan Reddy,Indore,West,Consumer,2023-11-12
+C0049,Yash Jain,Lucknow,North,Consumer,2023-01-28
+C0050,Diya Gupta,Delhi,North,Consumer,2024-09-20
+C0051,Rohan Das,Pune,West,Corporate,2023-08-17
+C0052,Nisha Verma,Kolkata,East,Consumer,2024-10-23
+C0053,Dev Verma,Delhi,North,Small Business,2024-08-20
+C0054,Nisha Verma,Kolkata,East,Consumer,2023-06-12
+C0055,Rohan Mehta,Bengaluru,South,Consumer,2023-07-28
+C0056,Diya Reddy,Indore,West,Small Business,2023-09-03
+C0057,Sneha Gupta,Hyderabad,South,Corporate,2023-07-04
+C0058,Arjun Jain,Chennai,South,Consumer,2024-12-15
+C0059,Meera Reddy,Chennai,South,Small Business,2024-03-23
+C0060,Yash Yadav,Jaipur,North,Consumer,2023-03-28
+C0061,Nisha Nair,Mumbai,West,Consumer,2023-09-07
+C0062,Aditya Verma,Indore,West,Consumer,2024-03-02
+C0063,Meera Reddy,Mumbai,West,Consumer,2023-09-27
+C0064,Aarav Das,Mumbai,West,Consumer,2023-05-03
+C0065,Pooja Jain,Chennai,South,Consumer,2023-10-15
+C0066,Kabir Patel,Kolkata,East,Consumer,2024-06-05
+C0067,Ananya Reddy,Lucknow,North,Consumer,2024-06-06
+C0068,Meera Singh,Patna,East,Consumer,2024-08-21
+C0069,Tanvi Gupta,Pune,West,Consumer,2023-10-10
+C0070,Ishaan Das,Kolkata,East,Small Business,2024-11-22
+C0071,Kavya Mehta,Pune,West,Consumer,2023-04-14
+C0072,Kabir Reddy,Lucknow,North,Consumer,2023-05-18
+C0073,Ananya Reddy,Lucknow,North,Consumer,2024-11-22
+C0074,Sneha Patel,Lucknow,North,Small Business,2024-07-03
+C0075,Aarav Iyer,Bhopal,West,Small Business,2023-09-17
+C0076,Vivaan Das,Bengaluru,South,Consumer,2024-09-01
+C0077,Yash Mehta,Bhopal,West,Consumer,2024-03-10
+C0078,Kavya Gupta,Bengaluru,South,Corporate,2023-10-13
+C0079,Arjun Nair,Lucknow,North,Consumer,2023-06-05
+C0080,Tanvi Yadav,Mumbai,West,Corporate,2023-07-25
+C0081,Kabir Sharma,Mumbai,West,Consumer,2024-06-18
+C0082,Rahul Iyer,Chennai,South,Consumer,2023-04-09
+C0083,Nisha Sharma,Bhopal,West,Corporate,2024-09-06
+C0084,Aman Verma,Kolkata,East,Consumer,2024-12-01
+C0085,Sneha Jain,Mumbai,West,Small Business,2023-03-21
+C0086,Aarav Yadav,Bengaluru,South,Corporate,2024-01-02
+C0087,Meera Patel,Jaipur,North,Consumer,2023-07-15
+C0088,Riya Mehta,Bengaluru,South,Consumer,2024-07-24
+C0089,Aarav Singh,Indore,West,Consumer,2023-03-25
+C0090,Diya Iyer,Bhopal,West,Consumer,2024-04-27
+C0091,Sneha Gupta,Delhi,North,Consumer,2024-02-12
+C0092,Dev Yadav,Indore,West,Consumer,2023-09-13
+C0093,Aditya Verma,Pune,West,Small Business,2024-01-15
+C0094,Sneha Patel,Lucknow,North,Small Business,2024-01-25
+C0095,Yash Yadav,Jaipur,North,Corporate,2023-02-16
+C0096,Pooja Jain,Indore,West,Consumer,2023-10-19
+C0097,Dev Verma,Delhi,North,Consumer,2023-11-18
+C0098,Aarav Patel,Patna,East,Consumer,2024-03-24
+C0099,Meera Verma,Indore,West,Small Business,2023-09-21
+C0100,Aditya Singh,Jaipur,North,Small Business,2024-11-06
+C0101,Meera Jain,Kolkata,East,Consumer,2023-04-16
+C0102,Sneha Singh,Patna,East,Small Business,2023-08-04
+C0103,Tanvi Jain,Hyderabad,South,Corporate,2024-12-27
+C0104,Meera Yadav,Kolkata,East,Consumer,2024-06-07
+C0105,Kabir Das,Hyderabad,South,Small Business,2023-07-17
+C0106,Rohan Jain,Mumbai,West,Small Business,2023-11-16
+C0107,Kavya Reddy,Chennai,South,Consumer,2024-09-20
+C0108,Nisha Patel,Pune,West,Small Business,2023-05-23
+C0109,Sneha Mehta,Hyderabad,South,Consumer,2024-02-10
+C0110,Aditya Yadav,Bhopal,West,Consumer,2023-01-10
+C0111,Nisha Iyer,Pune,West,Consumer,2024-06-08
+C0112,Dev Mehta,Jaipur,North,Consumer,2023-06-26
+C0113,Pooja Patel,Mumbai,West,Consumer,2023-10-26
+C0114,Dev Sharma,Pune,West,Small Business,2024-03-02
+C0115,Kavya Sharma,Chennai,South,Corporate,2023-05-22
+C0116,Nisha Das,Patna,East,Small Business,2023-01-05
+C0117,Rohan Singh,Bhopal,West,Consumer,2024-07-09
+C0118,Dev Patel,Delhi,North,Consumer,2023-11-22
+C0119,Tanvi Jain,Indore,West,Small Business,2024-04-15
+C0120,Ishaan Iyer,Delhi,North,Corporate,2024-01-20
+C0121,Rohan Iyer,Mumbai,West,Consumer,2023-11-02
+C0122,Aarav Jain,Jaipur,North,Consumer,2023-06-09
+C0123,Pooja Singh,Mumbai,West,Small Business,2023-02-12
+C0124,Kavya Singh,Pune,West,Small Business,2023-01-27
+C0125,Diya Gupta,Kolkata,East,Consumer,2024-08-27
+C0126,Riya Iyer,Indore,West,Consumer,2024-10-12
+C0127,Meera Patel,Hyderabad,South,Small Business,2023-04-21
+C0128,Aman Patel,Bhopal,West,Corporate,2023-12-07
+C0129,Diya Iyer,Indore,West,Corporate,2024-04-18
+C0130,Vivaan Mehta,Bengaluru,South,Consumer,2024-11-08
+C0131,Nisha Gupta,Hyderabad,South,Small Business,2024-09-09
+C0132,Diya Verma,Hyderabad,South,Consumer,2023-01-23
+C0133,Meera Yadav,Hyderabad,South,Consumer,2024-04-07
+C0134,Sneha Verma,Patna,East,Consumer,2024-03-24
+C0135,Nisha Reddy,Mumbai,West,Consumer,2024-12-17
+C0136,Kavya Jain,Pune,West,Consumer,2024-11-28
+C0137,Aditya Reddy,Kolkata,East,Consumer,2023-10-26
+C0138,Vivaan Reddy,Jaipur,North,Small Business,2024-05-17
+C0139,Pooja Verma,Chennai,South,Corporate,2023-04-05
+C0140,Tanvi Iyer,Delhi,North,Small Business,2024-04-06
+C0141,Rahul Verma,Lucknow,North,Corporate,2024-03-03
+C0142,Nisha Nair,Jaipur,North,Small Business,2023-05-02
+C0143,Arjun Jain,Bengaluru,South,Consumer,2024-04-22
+C0144,Diya Reddy,Pune,West,Corporate,2023-04-13
+C0145,Ishaan Verma,Kolkata,East,Consumer,2024-03-28
+C0146,Ananya Sharma,Indore,West,Consumer,2023-04-03
+C0147,Rahul Iyer,Hyderabad,South,Corporate,2024-10-25
+C0148,Ishaan Mehta,Bengaluru,South,Consumer,2024-08-22
+C0149,Rahul Reddy,Kolkata,East,Corporate,2023-08-16
+C0150,Sneha Gupta,Chennai,South,Consumer,2024-05-21
+C0151,Kavya Patel,Hyderabad,South,Consumer,2023-02-20
+C0152,Sneha Reddy,Lucknow,North,Consumer,2023-03-17
+C0153,Tanvi Mehta,Mumbai,West,Corporate,2023-08-14
+C0154,Arjun Gupta,Bengaluru,South,Corporate,2023-01-20
+C0155,Dev Singh,Indore,West,Consumer,2024-12-09
+C0156,Sneha Patel,Indore,West,Consumer,2023-04-04
+C0157,Pooja Singh,Lucknow,North,Consumer,2023-09-01
+C0158,Rohan Verma,Chennai,South,Consumer,2023-02-03
+C0159,Meera Gupta,Bhopal,West,Small Business,2023-09-10
+C0160,Kavya Singh,Bengaluru,South,Consumer,2023-10-11
+C0161,Meera Das,Delhi,North,Consumer,2024-06-20
+C0162,Aarav Das,Delhi,North,Consumer,2023-09-01
+C0163,Diya Sharma,Bengaluru,South,Small Business,2024-11-21
+C0164,Riya Patel,Bhopal,West,Consumer,2023-09-03
+C0165,Diya Yadav,Hyderabad,South,Consumer,2023-08-25
+C0166,Ananya Reddy,Delhi,North,Small Business,2023-01-10
+C0167,Kabir Das,Indore,West,Corporate,2024-04-11
+C0168,Tanvi Singh,Delhi,North,Small Business,2023-07-12
+C0169,Nisha Singh,Kolkata,East,Consumer,2024-08-07
+C0170,Tanvi Nair,Mumbai,West,Small Business,2024-07-02
+C0171,Riya Verma,Bhopal,West,Consumer,2023-07-26
+C0172,Kabir Mehta,Patna,East,Corporate,2023-07-10
+C0173,Aditya Gupta,Hyderabad,South,Corporate,2023-06-26
+C0174,Kavya Patel,Pune,West,Consumer,2023-05-27
+C0175,Tanvi Nair,Bhopal,West,Corporate,2024-01-09
+C0176,Diya Mehta,Indore,West,Consumer,2023-12-02
+C0177,Ishaan Iyer,Mumbai,West,Corporate,2024-11-25
+C0178,Tanvi Jain,Bengaluru,South,Consumer,2023-11-18
+C0179,Pooja Sharma,Mumbai,West,Small Business,2024-12-24
+C0180,Nisha Iyer,Delhi,North,Consumer,2023-08-26
+C0181,Rohan Gupta,Indore,West,Small Business,2024-06-14
+C0182,Arjun Singh,Bengaluru,South,Consumer,2023-06-10
+C0183,Riya Singh,Delhi,North,Consumer,2024-10-03
+C0184,Vivaan Singh,Jaipur,North,Corporate,2023-08-05
+C0185,Tanvi Gupta,Patna,East,Consumer,2023-04-04
+C0186,Riya Nair,Indore,West,Consumer,2023-01-11
+C0187,Dev Nair,Kolkata,East,Corporate,2023-07-11
+C0188,Meera Reddy,Patna,East,Consumer,2024-05-28
+C0189,Aditya Jain,Jaipur,North,Small Business,2024-09-24
+C0190,Sneha Jain,Pune,West,Consumer,2023-08-11
+C0191,Nisha Verma,Chennai,South,Consumer,2023-03-21
+C0192,Pooja Nair,Chennai,South,Corporate,2024-10-16
+C0193,Yash Iyer,Kolkata,East,Consumer,2024-11-08
+C0194,Riya Verma,Delhi,North,Small Business,2023-11-24
+C0195,Ishaan Jain,Hyderabad,South,Consumer,2024-05-09
+C0196,Aman Reddy,Jaipur,North,Consumer,2023-08-03
+C0197,Aman Nair,Jaipur,North,Consumer,2023-06-19
+C0198,Diya Yadav,Jaipur,North,Small Business,2024-10-28
+C0199,Vivaan Mehta,Delhi,North,Consumer,2024-08-22
+C0200,Ishaan Patel,Hyderabad,South,Consumer,2023-02-05
+C0201,Aarav Patel,Indore,West,Consumer,2024-03-10
+C0202,Aditya Reddy,Bengaluru,South,Consumer,2023-12-22
+C0203,Yash Das,Lucknow,North,Consumer,2024-04-08
+C0204,Tanvi Mehta,Indore,West,Corporate,2023-09-28
+C0205,Ananya Nair,Delhi,North,Consumer,2024-07-11
+C0206,Tanvi Sharma,Patna,East,Corporate,2023-05-25
+C0207,Kabir Sharma,Lucknow,North,Consumer,2023-03-10
+C0208,Ishaan Das,Mumbai,West,Consumer,2024-11-09
+C0209,Yash Iyer,Chennai,South,Consumer,2024-01-08
+C0210,Aditya Iyer,Hyderabad,South,Corporate,2023-03-16
+C0211,Kabir Nair,Mumbai,West,Corporate,2024-09-26
+C0212,Vivaan Gupta,Mumbai,West,Consumer,2024-09-21
+C0213,Ananya Verma,Patna,East,Consumer,2024-10-26
+C0214,Ananya Sharma,Pune,West,Consumer,2024-09-09
+C0215,Arjun Reddy,Jaipur,North,Corporate,2023-09-10
+C0216,Riya Patel,Jaipur,North,Corporate,2023-07-17
+C0217,Vivaan Das,Chennai,South,Consumer,2023-04-22
+C0218,Riya Das,Pune,West,Consumer,2023-03-14
+C0219,Nisha Sharma,Lucknow,North,Small Business,2024-09-22
+C0220,Meera Patel,Delhi,North,Consumer,2024-01-03
+C0221,Kavya Iyer,Bengaluru,South,Small Business,2024-01-28
+C0222,Yash Jain,Jaipur,North,Corporate,2024-06-21
+C0223,Ishaan Jain,Hyderabad,South,Consumer,2023-11-17
+C0224,Ananya Yadav,Jaipur,North,Small Business,2023-02-26
+C0225,Yash Mehta,Kolkata,East,Consumer,2024-02-20
+C0226,Dev Iyer,Pune,West,Consumer,2023-08-27
+C0227,Tanvi Yadav,Hyderabad,South,Small Business,2024-02-17
+C0228,Diya Verma,Chennai,South,Consumer,2024-05-12
+C0229,Ishaan Jain,Mumbai,West,Consumer,2023-08-10
+C0230,Riya Yadav,Mumbai,West,Small Business,2023-03-01
+C0231,Arjun Nair,Patna,East,Consumer,2024-08-11
+C0232,Diya Mehta,Patna,East,Consumer,2024-08-15
+C0233,Aditya Reddy,Mumbai,West,Small Business,2024-03-20
+C0234,Aarav Reddy,Jaipur,North,Corporate,2023-01-18
+C0235,Diya Verma,Lucknow,North,Consumer,2023-06-05
+C0236,Aditya Gupta,Kolkata,East,Consumer,2023-05-25
+C0237,Diya Reddy,Jaipur,North,Small Business,2023-06-09
+C0238,Aditya Sharma,Bhopal,West,Consumer,2024-06-23
+C0239,Kavya Singh,Jaipur,North,Consumer,2023-10-17
+C0240,Meera Sharma,Lucknow,North,Small Business,2023-02-22
+C0241,Aman Sharma,Jaipur,North,Consumer,2023-05-26
+C0242,Meera Patel,Indore,West,Small Business,2024-03-25
+C0243,Ananya Singh,Bengaluru,South,Consumer,2024-10-13
+C0244,Pooja Iyer,Pune,West,Small Business,2023-12-09
+C0245,Aarav Verma,Hyderabad,South,Consumer,2024-01-22
+C0246,Vivaan Mehta,Delhi,North,Small Business,2023-01-19
+C0247,Meera Gupta,Bhopal,West,Consumer,2023-07-05
+C0248,Ishaan Verma,Lucknow,North,Consumer,2023-05-13
+C0249,Vivaan Singh,Bhopal,West,Consumer,2024-09-19
+C0250,Kavya Gupta,Delhi,North,Consumer,2023-05-17

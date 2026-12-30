@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Wireless Earbuds,Electronics,1499,929
+P002,Smart Watch,Electronics,3499,2379
+P003,Power Bank 20000mAh,Electronics,1299,844
+P004,Bluetooth Speaker,Electronics,2199,1451
+P005,USB-C Charger,Electronics,799,439
+P006,Steel Water Bottle,Home,499,240
+P007,Non-stick Pan,Home,1199,707
+P008,Bedsheet Set,Home,1599,847
+P009,LED Desk Lamp,Home,899,503
+P010,Storage Box Set,Home,699,350
+P011,Cotton Kurta,Fashion,999,450
+P012,Running Shoes,Fashion,2499,1449
+P013,Denim Jacket,Fashion,1899,987
+P014,Leather Wallet,Fashion,599,252
+P015,Backpack,Fashion,1399,755
+P016,Basmati Rice 5kg,Grocery,649,532
+P017,Cold-pressed Oil 1L,Grocery,329,257
+P018,Dry Fruits Mix 500g,Grocery,749,547
+P019,Green Tea 100 bags,Grocery,399,259
+P020,Millet Muesli,Grocery,299,209

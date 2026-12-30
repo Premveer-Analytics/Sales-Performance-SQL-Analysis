@@ -1,0 +1,557 @@
+order_id,customer_id,order_date,channel,payment_method,status
+O00001,C0051,2025-01-06,Marketplace,Card,Delivered
+O00002,C0043,2025-01-21,Marketplace,COD,Delivered
+O00003,C0123,2025-01-21,Website,UPI,Delivered
+O00004,C0093,2025-01-03,Mobile App,Wallet,Delivered
+O00005,C0160,2025-01-16,Website,UPI,Delivered
+O00006,C0213,2025-01-13,Mobile App,UPI,Delivered
+O00007,C0115,2025-01-09,Marketplace,Card,Delivered
+O00008,C0151,2025-01-07,Website,UPI,Delivered
+O00009,C0123,2025-01-16,Website,Card,Cancelled
+O00010,C0035,2025-01-11,Marketplace,UPI,Delivered
+O00011,C0227,2025-01-16,Mobile App,UPI,Delivered
+O00012,C0178,2025-01-04,Mobile App,Card,Delivered
+O00013,C0193,2025-01-17,Website,Card,Delivered
+O00014,C0132,2025-01-12,Mobile App,UPI,Delivered
+O00015,C0029,2025-01-23,Mobile App,Wallet,Delivered
+O00016,C0224,2025-01-24,Mobile App,Card,Delivered
+O00017,C0087,2025-01-11,Website,UPI,Delivered
+O00018,C0115,2025-01-16,Mobile App,UPI,Delivered
+O00019,C0166,2025-01-03,Website,COD,Delivered
+O00020,C0005,2025-01-01,Mobile App,UPI,Delivered
+O00021,C0120,2025-01-12,Website,UPI,Cancelled
+O00022,C0022,2025-01-19,Mobile App,UPI,Delivered
+O00023,C0149,2025-01-10,Website,UPI,Returned
+O00024,C0224,2025-01-06,Marketplace,Card,Cancelled
+O00025,C0234,2025-01-14,Mobile App,UPI,Delivered
+O00026,C0050,2025-01-14,Mobile App,UPI,Delivered
+O00027,C0017,2025-01-07,Mobile App,UPI,Delivered
+O00028,C0226,2025-01-18,Mobile App,UPI,Returned
+O00029,C0202,2025-01-11,Marketplace,UPI,Delivered
+O00030,C0086,2025-01-10,Website,Card,Delivered
+O00031,C0107,2025-01-22,Mobile App,UPI,Delivered
+O00032,C0217,2025-01-07,Mobile App,UPI,Delivered
+O00033,C0114,2025-01-13,Marketplace,UPI,Delivered
+O00034,C0133,2025-01-11,Mobile App,Card,Delivered
+O00035,C0186,2025-02-01,Mobile App,Card,Delivered
+O00036,C0035,2025-02-11,Website,UPI,Delivered
+O00037,C0037,2025-02-11,Website,UPI,Delivered
+O00038,C0098,2025-02-16,Website,Card,Delivered
+O00039,C0126,2025-02-12,Mobile App,Card,Delivered
+O00040,C0095,2025-02-18,Website,Card,Delivered
+O00041,C0232,2025-02-23,Website,UPI,Delivered
+O00042,C0020,2025-02-06,Mobile App,COD,Delivered
+O00043,C0042,2025-02-04,Website,UPI,Delivered
+O00044,C0092,2025-02-02,Mobile App,UPI,Delivered
+O00045,C0203,2025-02-13,Mobile App,COD,Delivered
+O00046,C0223,2025-02-22,Mobile App,Wallet,Returned
+O00047,C0225,2025-02-15,Mobile App,UPI,Cancelled
+O00048,C0011,2025-02-09,Website,Card,Delivered
+O00049,C0240,2025-02-19,Website,Wallet,Delivered
+O00050,C0210,2025-02-12,Mobile App,COD,Delivered
+O00051,C0174,2025-02-16,Website,COD,Cancelled
+O00052,C0114,2025-02-13,Website,UPI,Delivered
+O00053,C0174,2025-02-23,Mobile App,Card,Returned
+O00054,C0161,2025-02-23,Website,UPI,Delivered
+O00055,C0126,2025-02-20,Mobile App,Wallet,Delivered
+O00056,C0131,2025-02-15,Mobile App,UPI,Delivered
+O00057,C0085,2025-02-11,Mobile App,COD,Delivered
+O00058,C0177,2025-02-06,Mobile App,UPI,Delivered
+O00059,C0218,2025-02-11,Mobile App,UPI,Delivered
+O00060,C0206,2025-02-17,Mobile App,UPI,Delivered
+O00061,C0159,2025-02-18,Website,Card,Delivered
+O00062,C0236,2025-02-09,Marketplace,UPI,Returned
+O00063,C0236,2025-02-19,Mobile App,Card,Delivered
+O00064,C0040,2025-02-27,Mobile App,UPI,Delivered
+O00065,C0115,2025-02-20,Website,Wallet,Delivered
+O00066,C0186,2025-02-25,Mobile App,COD,Delivered
+O00067,C0111,2025-02-21,Website,Wallet,Delivered
+O00068,C0227,2025-02-05,Mobile App,Card,Delivered
+O00069,C0003,2025-03-16,Mobile App,UPI,Delivered
+O00070,C0181,2025-03-20,Mobile App,Wallet,Delivered
+O00071,C0228,2025-03-13,Website,UPI,Delivered
+O00072,C0043,2025-03-15,Mobile App,Card,Returned
+O00073,C0059,2025-03-27,Marketplace,Card,Returned
+O00074,C0200,2025-03-25,Website,UPI,Delivered
+O00075,C0144,2025-03-03,Marketplace,UPI,Cancelled
+O00076,C0235,2025-03-09,Website,Wallet,Delivered
+O00077,C0234,2025-03-23,Website,UPI,Delivered
+O00078,C0172,2025-03-18,Marketplace,UPI,Delivered
+O00079,C0115,2025-03-20,Marketplace,UPI,Delivered
+O00080,C0025,2025-03-02,Website,UPI,Delivered
+O00081,C0032,2025-03-22,Mobile App,COD,Delivered
+O00082,C0069,2025-03-28,Mobile App,Wallet,Delivered
+O00083,C0042,2025-03-16,Mobile App,UPI,Delivered
+O00084,C0202,2025-03-20,Marketplace,UPI,Delivered
+O00085,C0007,2025-03-11,Mobile App,COD,Delivered
+O00086,C0024,2025-03-16,Marketplace,Card,Delivered
+O00087,C0082,2025-03-25,Website,Card,Delivered
+O00088,C0177,2025-03-02,Website,UPI,Delivered
+O00089,C0132,2025-03-28,Website,Card,Delivered
+O00090,C0237,2025-03-21,Mobile App,COD,Delivered
+O00091,C0147,2025-03-02,Mobile App,COD,Returned
+O00092,C0210,2025-03-19,Mobile App,UPI,Delivered
+O00093,C0011,2025-03-26,Mobile App,UPI,Delivered
+O00094,C0184,2025-03-22,Website,Card,Delivered
+O00095,C0201,2025-03-14,Website,UPI,Delivered
+O00096,C0218,2025-03-23,Website,Card,Cancelled
+O00097,C0250,2025-03-08,Website,Wallet,Delivered
+O00098,C0149,2025-03-10,Mobile App,UPI,Delivered
+O00099,C0239,2025-03-10,Website,Wallet,Delivered
+O00100,C0053,2025-03-01,Marketplace,Card,Delivered
+O00101,C0039,2025-03-16,Mobile App,UPI,Delivered
+O00102,C0045,2025-03-15,Website,Card,Returned
+O00103,C0009,2025-03-20,Website,UPI,Delivered
+O00104,C0209,2025-03-20,Mobile App,COD,Delivered
+O00105,C0081,2025-03-22,Mobile App,UPI,Delivered
+O00106,C0163,2025-03-04,Mobile App,UPI,Delivered
+O00107,C0050,2025-03-09,Marketplace,UPI,Delivered
+O00108,C0050,2025-03-01,Mobile App,Wallet,Delivered
+O00109,C0222,2025-04-04,Mobile App,Card,Delivered
+O00110,C0102,2025-04-09,Website,UPI,Delivered
+O00111,C0151,2025-04-25,Mobile App,Card,Delivered
+O00112,C0243,2025-04-27,Marketplace,UPI,Delivered
+O00113,C0137,2025-04-19,Marketplace,Card,Delivered
+O00114,C0218,2025-04-10,Mobile App,UPI,Delivered
+O00115,C0081,2025-04-28,Mobile App,Card,Delivered
+O00116,C0097,2025-04-04,Mobile App,UPI,Delivered
+O00117,C0241,2025-04-22,Mobile App,UPI,Delivered
+O00118,C0157,2025-04-23,Mobile App,UPI,Delivered
+O00119,C0044,2025-04-17,Mobile App,Card,Delivered
+O00120,C0220,2025-04-24,Mobile App,Card,Delivered
+O00121,C0163,2025-04-05,Marketplace,Wallet,Delivered
+O00122,C0048,2025-04-08,Mobile App,UPI,Delivered
+O00123,C0117,2025-04-05,Website,COD,Delivered
+O00124,C0081,2025-04-28,Mobile App,Wallet,Returned
+O00125,C0069,2025-04-01,Website,Wallet,Delivered
+O00126,C0227,2025-04-21,Marketplace,UPI,Delivered
+O00127,C0216,2025-04-09,Mobile App,Wallet,Delivered
+O00128,C0189,2025-04-23,Marketplace,UPI,Delivered
+O00129,C0035,2025-04-09,Mobile App,Card,Delivered
+O00130,C0176,2025-04-28,Website,Card,Delivered
+O00131,C0104,2025-04-12,Marketplace,Card,Delivered
+O00132,C0246,2025-04-15,Website,UPI,Delivered
+O00133,C0017,2025-04-18,Mobile App,COD,Returned
+O00134,C0112,2025-04-11,Mobile App,UPI,Delivered
+O00135,C0015,2025-04-28,Mobile App,Wallet,Delivered
+O00136,C0081,2025-04-09,Marketplace,Card,Delivered
+O00137,C0010,2025-04-28,Mobile App,UPI,Delivered
+O00138,C0137,2025-04-19,Mobile App,Card,Delivered
+O00139,C0250,2025-04-02,Mobile App,UPI,Returned
+O00140,C0161,2025-04-28,Mobile App,UPI,Delivered
+O00141,C0240,2025-04-06,Mobile App,Card,Delivered
+O00142,C0236,2025-04-15,Website,Wallet,Delivered
+O00143,C0059,2025-04-15,Mobile App,UPI,Delivered
+O00144,C0032,2025-04-25,Mobile App,Wallet,Delivered
+O00145,C0184,2025-04-23,Marketplace,COD,Delivered
+O00146,C0068,2025-04-23,Mobile App,Card,Delivered
+O00147,C0093,2025-04-04,Marketplace,Wallet,Cancelled
+O00148,C0020,2025-04-10,Mobile App,Card,Delivered
+O00149,C0163,2025-04-04,Mobile App,Wallet,Delivered
+O00150,C0113,2025-04-09,Website,COD,Delivered
+O00151,C0086,2025-04-02,Mobile App,UPI,Delivered
+O00152,C0103,2025-05-18,Website,UPI,Delivered
+O00153,C0049,2025-05-25,Mobile App,UPI,Delivered
+O00154,C0071,2025-05-17,Mobile App,Card,Delivered
+O00155,C0208,2025-05-20,Mobile App,Card,Delivered
+O00156,C0092,2025-05-07,Mobile App,UPI,Delivered
+O00157,C0103,2025-05-12,Mobile App,Wallet,Delivered
+O00158,C0231,2025-05-27,Mobile App,UPI,Delivered
+O00159,C0038,2025-05-11,Website,UPI,Delivered
+O00160,C0156,2025-05-18,Mobile App,UPI,Delivered
+O00161,C0102,2025-05-08,Mobile App,UPI,Delivered
+O00162,C0136,2025-05-01,Website,Wallet,Delivered
+O00163,C0200,2025-05-25,Mobile App,COD,Delivered
+O00164,C0031,2025-05-02,Website,UPI,Delivered
+O00165,C0076,2025-05-21,Website,UPI,Delivered
+O00166,C0198,2025-05-25,Mobile App,Card,Delivered
+O00167,C0022,2025-05-21,Mobile App,COD,Cancelled
+O00168,C0169,2025-05-17,Website,Card,Delivered
+O00169,C0063,2025-05-26,Website,UPI,Delivered
+O00170,C0250,2025-05-17,Website,UPI,Delivered
+O00171,C0068,2025-05-05,Marketplace,Card,Delivered
+O00172,C0148,2025-05-05,Mobile App,Wallet,Returned
+O00173,C0216,2025-05-17,Mobile App,UPI,Delivered
+O00174,C0143,2025-05-09,Mobile App,UPI,Delivered
+O00175,C0160,2025-05-22,Website,Card,Delivered
+O00176,C0014,2025-05-24,Website,UPI,Delivered
+O00177,C0135,2025-05-16,Mobile App,Card,Delivered
+O00178,C0135,2025-05-22,Marketplace,Card,Delivered
+O00179,C0042,2025-05-20,Mobile App,UPI,Delivered
+O00180,C0191,2025-05-26,Website,Card,Cancelled
+O00181,C0214,2025-05-06,Mobile App,UPI,Delivered
+O00182,C0175,2025-05-07,Marketplace,COD,Delivered
+O00183,C0038,2025-05-03,Mobile App,COD,Cancelled
+O00184,C0123,2025-05-02,Marketplace,UPI,Delivered
+O00185,C0168,2025-05-15,Mobile App,COD,Delivered
+O00186,C0089,2025-05-13,Mobile App,Card,Delivered
+O00187,C0174,2025-05-08,Website,UPI,Returned
+O00188,C0105,2025-05-02,Mobile App,UPI,Delivered
+O00189,C0186,2025-05-06,Mobile App,Wallet,Cancelled
+O00190,C0074,2025-05-05,Mobile App,UPI,Delivered
+O00191,C0013,2025-05-05,Mobile App,UPI,Delivered
+O00192,C0179,2025-05-18,Marketplace,UPI,Delivered
+O00193,C0234,2025-05-20,Website,UPI,Delivered
+O00194,C0111,2025-05-04,Mobile App,Card,Delivered
+O00195,C0232,2025-06-10,Website,COD,Delivered
+O00196,C0138,2025-06-23,Marketplace,Card,Delivered
+O00197,C0096,2025-06-03,Mobile App,Card,Delivered
+O00198,C0223,2025-06-06,Marketplace,UPI,Delivered
+O00199,C0090,2025-06-18,Mobile App,Card,Delivered
+O00200,C0163,2025-06-08,Mobile App,Card,Delivered
+O00201,C0012,2025-06-07,Mobile App,UPI,Delivered
+O00202,C0172,2025-06-13,Mobile App,UPI,Returned
+O00203,C0054,2025-06-05,Marketplace,Wallet,Delivered
+O00204,C0070,2025-06-27,Mobile App,UPI,Delivered
+O00205,C0137,2025-06-07,Website,COD,Delivered
+O00206,C0181,2025-06-17,Mobile App,UPI,Delivered
+O00207,C0148,2025-06-25,Marketplace,UPI,Delivered
+O00208,C0169,2025-06-14,Mobile App,Card,Cancelled
+O00209,C0174,2025-06-01,Marketplace,UPI,Delivered
+O00210,C0029,2025-06-11,Mobile App,Wallet,Delivered
+O00211,C0127,2025-06-25,Marketplace,Card,Delivered
+O00212,C0213,2025-06-02,Marketplace,COD,Delivered
+O00213,C0145,2025-06-10,Website,Card,Delivered
+O00214,C0064,2025-06-27,Mobile App,UPI,Delivered
+O00215,C0201,2025-06-03,Mobile App,COD,Delivered
+O00216,C0240,2025-06-28,Website,UPI,Delivered
+O00217,C0055,2025-06-06,Mobile App,Card,Delivered
+O00218,C0077,2025-06-21,Marketplace,UPI,Delivered
+O00219,C0012,2025-06-17,Website,Card,Delivered
+O00220,C0111,2025-06-28,Marketplace,Card,Delivered
+O00221,C0024,2025-06-25,Mobile App,UPI,Delivered
+O00222,C0001,2025-06-10,Website,UPI,Delivered
+O00223,C0024,2025-06-17,Mobile App,UPI,Delivered
+O00224,C0123,2025-06-08,Marketplace,Card,Returned
+O00225,C0034,2025-06-06,Mobile App,UPI,Delivered
+O00226,C0208,2025-06-28,Mobile App,COD,Delivered
+O00227,C0138,2025-06-11,Mobile App,UPI,Delivered
+O00228,C0132,2025-06-25,Marketplace,Card,Delivered
+O00229,C0230,2025-06-28,Marketplace,COD,Delivered
+O00230,C0165,2025-06-20,Mobile App,UPI,Delivered
+O00231,C0080,2025-06-04,Marketplace,UPI,Delivered
+O00232,C0031,2025-06-25,Marketplace,Card,Delivered
+O00233,C0172,2025-06-02,Website,Card,Delivered
+O00234,C0132,2025-06-18,Website,Wallet,Delivered
+O00235,C0063,2025-06-24,Website,COD,Returned
+O00236,C0018,2025-06-27,Mobile App,Wallet,Delivered
+O00237,C0130,2025-06-28,Mobile App,Card,Delivered
+O00238,C0171,2025-07-17,Marketplace,Card,Delivered
+O00239,C0136,2025-07-17,Marketplace,Card,Delivered
+O00240,C0110,2025-07-24,Website,Wallet,Delivered
+O00241,C0125,2025-07-15,Marketplace,COD,Delivered
+O00242,C0167,2025-07-14,Mobile App,UPI,Delivered
+O00243,C0139,2025-07-17,Mobile App,Card,Delivered
+O00244,C0202,2025-07-17,Website,UPI,Delivered
+O00245,C0092,2025-07-06,Website,UPI,Delivered
+O00246,C0139,2025-07-20,Website,UPI,Delivered
+O00247,C0210,2025-07-26,Website,UPI,Delivered
+O00248,C0101,2025-07-17,Website,Wallet,Delivered
+O00249,C0141,2025-07-04,Website,UPI,Delivered
+O00250,C0099,2025-07-20,Marketplace,UPI,Delivered
+O00251,C0131,2025-07-25,Website,UPI,Delivered
+O00252,C0185,2025-07-23,Mobile App,Card,Returned
+O00253,C0058,2025-07-07,Mobile App,UPI,Delivered
+O00254,C0125,2025-07-20,Website,COD,Delivered
+O00255,C0094,2025-07-04,Website,UPI,Delivered
+O00256,C0114,2025-07-26,Website,UPI,Delivered
+O00257,C0099,2025-07-16,Mobile App,Card,Delivered
+O00258,C0221,2025-07-20,Mobile App,Card,Delivered
+O00259,C0148,2025-07-02,Mobile App,Card,Delivered
+O00260,C0078,2025-07-08,Marketplace,UPI,Cancelled
+O00261,C0003,2025-07-06,Mobile App,Card,Delivered
+O00262,C0036,2025-07-18,Mobile App,Wallet,Delivered
+O00263,C0215,2025-07-18,Marketplace,COD,Delivered
+O00264,C0007,2025-07-28,Website,Card,Delivered
+O00265,C0212,2025-07-09,Website,UPI,Cancelled
+O00266,C0033,2025-07-24,Marketplace,Wallet,Delivered
+O00267,C0137,2025-07-21,Website,COD,Delivered
+O00268,C0026,2025-07-15,Mobile App,COD,Delivered
+O00269,C0087,2025-07-23,Marketplace,Card,Delivered
+O00270,C0043,2025-07-07,Mobile App,UPI,Delivered
+O00271,C0244,2025-07-05,Mobile App,UPI,Returned
+O00272,C0177,2025-07-27,Website,UPI,Delivered
+O00273,C0205,2025-07-26,Mobile App,Card,Delivered
+O00274,C0164,2025-07-20,Mobile App,Card,Delivered
+O00275,C0235,2025-07-05,Marketplace,Card,Delivered
+O00276,C0008,2025-07-09,Website,Wallet,Delivered
+O00277,C0223,2025-07-12,Website,Wallet,Returned
+O00278,C0171,2025-07-27,Mobile App,COD,Delivered
+O00279,C0072,2025-07-09,Mobile App,Card,Delivered
+O00280,C0058,2025-07-03,Website,UPI,Delivered
+O00281,C0211,2025-07-04,Website,Card,Delivered
+O00282,C0055,2025-08-20,Website,Card,Delivered
+O00283,C0182,2025-08-17,Mobile App,UPI,Delivered
+O00284,C0044,2025-08-08,Mobile App,UPI,Delivered
+O00285,C0221,2025-08-25,Mobile App,COD,Returned
+O00286,C0062,2025-08-27,Website,COD,Returned
+O00287,C0219,2025-08-25,Website,Card,Returned
+O00288,C0163,2025-08-12,Marketplace,COD,Delivered
+O00289,C0012,2025-08-27,Marketplace,UPI,Delivered
+O00290,C0036,2025-08-01,Mobile App,COD,Delivered
+O00291,C0005,2025-08-06,Mobile App,Card,Delivered
+O00292,C0077,2025-08-21,Website,Card,Delivered
+O00293,C0030,2025-08-07,Mobile App,UPI,Delivered
+O00294,C0124,2025-08-23,Marketplace,UPI,Delivered
+O00295,C0017,2025-08-23,Website,Card,Returned
+O00296,C0148,2025-08-08,Mobile App,Card,Delivered
+O00297,C0033,2025-08-08,Website,Wallet,Delivered
+O00298,C0065,2025-08-06,Marketplace,UPI,Delivered
+O00299,C0024,2025-08-18,Marketplace,Card,Returned
+O00300,C0020,2025-08-06,Mobile App,Card,Delivered
+O00301,C0114,2025-08-10,Mobile App,COD,Delivered
+O00302,C0071,2025-08-12,Marketplace,Card,Cancelled
+O00303,C0247,2025-08-03,Website,UPI,Delivered
+O00304,C0225,2025-08-28,Mobile App,Card,Delivered
+O00305,C0046,2025-08-10,Marketplace,COD,Delivered
+O00306,C0025,2025-08-22,Mobile App,Card,Delivered
+O00307,C0240,2025-08-08,Website,Wallet,Delivered
+O00308,C0073,2025-08-13,Mobile App,Card,Delivered
+O00309,C0245,2025-08-02,Mobile App,UPI,Delivered
+O00310,C0108,2025-08-27,Mobile App,Wallet,Delivered
+O00311,C0003,2025-08-15,Mobile App,Card,Delivered
+O00312,C0173,2025-08-05,Marketplace,COD,Delivered
+O00313,C0022,2025-08-28,Mobile App,UPI,Delivered
+O00314,C0094,2025-08-11,Mobile App,COD,Delivered
+O00315,C0248,2025-08-17,Website,Card,Delivered
+O00316,C0017,2025-08-16,Marketplace,Card,Delivered
+O00317,C0180,2025-08-05,Mobile App,Card,Delivered
+O00318,C0091,2025-08-20,Mobile App,Card,Delivered
+O00319,C0080,2025-08-22,Website,Wallet,Returned
+O00320,C0042,2025-08-24,Website,Wallet,Delivered
+O00321,C0215,2025-08-22,Website,UPI,Delivered
+O00322,C0011,2025-08-12,Website,Wallet,Delivered
+O00323,C0034,2025-08-02,Marketplace,Wallet,Delivered
+O00324,C0109,2025-08-02,Website,Card,Delivered
+O00325,C0206,2025-08-19,Marketplace,COD,Delivered
+O00326,C0090,2025-08-20,Mobile App,UPI,Delivered
+O00327,C0250,2025-08-28,Website,UPI,Returned
+O00328,C0196,2025-09-11,Website,UPI,Delivered
+O00329,C0026,2025-09-27,Mobile App,Card,Delivered
+O00330,C0008,2025-09-24,Website,UPI,Delivered
+O00331,C0071,2025-09-06,Mobile App,Card,Delivered
+O00332,C0031,2025-09-15,Mobile App,Card,Delivered
+O00333,C0223,2025-09-13,Website,Wallet,Delivered
+O00334,C0100,2025-09-23,Marketplace,UPI,Delivered
+O00335,C0046,2025-09-23,Mobile App,UPI,Delivered
+O00336,C0143,2025-09-13,Mobile App,Wallet,Returned
+O00337,C0130,2025-09-26,Mobile App,Wallet,Delivered
+O00338,C0099,2025-09-02,Website,Wallet,Delivered
+O00339,C0067,2025-09-11,Website,Wallet,Delivered
+O00340,C0165,2025-09-24,Mobile App,UPI,Delivered
+O00341,C0190,2025-09-06,Mobile App,UPI,Delivered
+O00342,C0099,2025-09-17,Marketplace,UPI,Delivered
+O00343,C0081,2025-09-03,Mobile App,Card,Delivered
+O00344,C0085,2025-09-13,Marketplace,UPI,Delivered
+O00345,C0071,2025-09-20,Website,UPI,Delivered
+O00346,C0049,2025-09-04,Mobile App,UPI,Delivered
+O00347,C0236,2025-09-27,Website,Card,Delivered
+O00348,C0176,2025-09-13,Mobile App,Card,Delivered
+O00349,C0082,2025-09-15,Marketplace,Wallet,Delivered
+O00350,C0226,2025-09-25,Mobile App,UPI,Delivered
+O00351,C0233,2025-09-24,Website,UPI,Delivered
+O00352,C0189,2025-09-10,Mobile App,UPI,Delivered
+O00353,C0149,2025-09-09,Marketplace,Card,Delivered
+O00354,C0096,2025-09-03,Mobile App,UPI,Delivered
+O00355,C0120,2025-09-08,Mobile App,UPI,Delivered
+O00356,C0194,2025-09-21,Marketplace,Card,Delivered
+O00357,C0124,2025-09-26,Mobile App,Card,Returned
+O00358,C0243,2025-09-28,Website,UPI,Cancelled
+O00359,C0086,2025-09-23,Mobile App,UPI,Delivered
+O00360,C0100,2025-09-20,Mobile App,Wallet,Delivered
+O00361,C0133,2025-09-01,Marketplace,Card,Returned
+O00362,C0116,2025-09-01,Marketplace,UPI,Delivered
+O00363,C0153,2025-09-10,Website,Card,Delivered
+O00364,C0055,2025-09-26,Mobile App,UPI,Delivered
+O00365,C0056,2025-09-06,Website,COD,Delivered
+O00366,C0010,2025-09-07,Marketplace,Card,Delivered
+O00367,C0165,2025-09-03,Mobile App,Wallet,Delivered
+O00368,C0200,2025-09-07,Website,Card,Delivered
+O00369,C0065,2025-09-26,Marketplace,Card,Delivered
+O00370,C0021,2025-09-11,Website,UPI,Delivered
+O00371,C0079,2025-09-26,Website,Card,Delivered
+O00372,C0064,2025-09-28,Website,Wallet,Delivered
+O00373,C0080,2025-09-12,Mobile App,Wallet,Delivered
+O00374,C0050,2025-09-05,Website,UPI,Delivered
+O00375,C0247,2025-09-28,Mobile App,Wallet,Delivered
+O00376,C0032,2025-09-05,Website,Card,Delivered
+O00377,C0196,2025-10-27,Website,COD,Delivered
+O00378,C0246,2025-10-08,Website,COD,Delivered
+O00379,C0241,2025-10-22,Mobile App,UPI,Delivered
+O00380,C0088,2025-10-26,Mobile App,UPI,Delivered
+O00381,C0120,2025-10-09,Mobile App,Wallet,Delivered
+O00382,C0059,2025-10-28,Mobile App,UPI,Delivered
+O00383,C0110,2025-10-15,Website,UPI,Delivered
+O00384,C0128,2025-10-17,Website,COD,Delivered
+O00385,C0059,2025-10-20,Mobile App,UPI,Delivered
+O00386,C0215,2025-10-03,Mobile App,UPI,Delivered
+O00387,C0187,2025-10-27,Website,UPI,Delivered
+O00388,C0078,2025-10-04,Marketplace,COD,Delivered
+O00389,C0012,2025-10-01,Website,Card,Returned
+O00390,C0010,2025-10-24,Mobile App,Wallet,Returned
+O00391,C0086,2025-10-03,Website,COD,Delivered
+O00392,C0042,2025-10-27,Mobile App,Card,Delivered
+O00393,C0055,2025-10-20,Mobile App,COD,Delivered
+O00394,C0218,2025-10-09,Website,Card,Delivered
+O00395,C0137,2025-10-09,Website,UPI,Delivered
+O00396,C0021,2025-10-22,Mobile App,UPI,Delivered
+O00397,C0062,2025-10-07,Marketplace,Card,Delivered
+O00398,C0134,2025-10-14,Website,Wallet,Delivered
+O00399,C0228,2025-10-11,Mobile App,Card,Delivered
+O00400,C0207,2025-10-25,Mobile App,UPI,Delivered
+O00401,C0143,2025-10-03,Website,UPI,Returned
+O00402,C0015,2025-10-20,Mobile App,Card,Delivered
+O00403,C0028,2025-10-08,Marketplace,UPI,Delivered
+O00404,C0054,2025-10-05,Marketplace,Card,Delivered
+O00405,C0091,2025-10-27,Marketplace,UPI,Delivered
+O00406,C0116,2025-10-09,Marketplace,Wallet,Delivered
+O00407,C0191,2025-10-07,Mobile App,UPI,Delivered
+O00408,C0134,2025-10-10,Marketplace,UPI,Delivered
+O00409,C0173,2025-10-18,Website,Card,Delivered
+O00410,C0186,2025-10-01,Marketplace,COD,Delivered
+O00411,C0214,2025-10-17,Website,Wallet,Delivered
+O00412,C0160,2025-10-22,Website,Card,Delivered
+O00413,C0008,2025-10-06,Marketplace,UPI,Returned
+O00414,C0194,2025-10-05,Website,UPI,Returned
+O00415,C0175,2025-10-24,Marketplace,UPI,Returned
+O00416,C0126,2025-10-08,Website,UPI,Delivered
+O00417,C0008,2025-10-08,Marketplace,Card,Delivered
+O00418,C0182,2025-10-28,Mobile App,UPI,Delivered
+O00419,C0061,2025-10-11,Mobile App,UPI,Delivered
+O00420,C0049,2025-10-25,Marketplace,Card,Delivered
+O00421,C0209,2025-10-01,Mobile App,UPI,Delivered
+O00422,C0218,2025-10-01,Mobile App,Card,Delivered
+O00423,C0003,2025-10-08,Mobile App,UPI,Delivered
+O00424,C0169,2025-10-25,Marketplace,Card,Delivered
+O00425,C0077,2025-10-10,Mobile App,UPI,Delivered
+O00426,C0240,2025-10-02,Mobile App,UPI,Delivered
+O00427,C0172,2025-10-02,Mobile App,Card,Delivered
+O00428,C0202,2025-10-13,Website,Card,Delivered
+O00429,C0156,2025-10-08,Website,UPI,Delivered
+O00430,C0158,2025-10-03,Mobile App,Card,Delivered
+O00431,C0233,2025-10-28,Mobile App,Card,Delivered
+O00432,C0029,2025-10-04,Marketplace,Card,Delivered
+O00433,C0094,2025-10-07,Website,Wallet,Delivered
+O00434,C0137,2025-10-05,Marketplace,Card,Delivered
+O00435,C0080,2025-10-22,Website,COD,Delivered
+O00436,C0074,2025-10-05,Website,UPI,Delivered
+O00437,C0002,2025-10-17,Website,Wallet,Delivered
+O00438,C0181,2025-10-14,Marketplace,UPI,Delivered
+O00439,C0115,2025-10-17,Mobile App,Wallet,Delivered
+O00440,C0114,2025-10-28,Mobile App,Wallet,Returned
+O00441,C0189,2025-10-20,Mobile App,COD,Delivered
+O00442,C0048,2025-10-03,Mobile App,UPI,Delivered
+O00443,C0160,2025-10-09,Mobile App,COD,Delivered
+O00444,C0223,2025-10-25,Mobile App,UPI,Delivered
+O00445,C0019,2025-10-25,Website,UPI,Delivered
+O00446,C0023,2025-11-19,Mobile App,Card,Delivered
+O00447,C0030,2025-11-17,Mobile App,UPI,Delivered
+O00448,C0066,2025-11-17,Website,Card,Delivered
+O00449,C0146,2025-11-14,Mobile App,UPI,Delivered
+O00450,C0182,2025-11-28,Mobile App,UPI,Delivered
+O00451,C0034,2025-11-10,Mobile App,UPI,Delivered
+O00452,C0230,2025-11-22,Mobile App,UPI,Delivered
+O00453,C0074,2025-11-19,Mobile App,UPI,Delivered
+O00454,C0065,2025-11-01,Website,UPI,Returned
+O00455,C0107,2025-11-04,Website,Card,Delivered
+O00456,C0116,2025-11-04,Marketplace,UPI,Delivered
+O00457,C0059,2025-11-06,Mobile App,COD,Delivered
+O00458,C0137,2025-11-14,Website,UPI,Cancelled
+O00459,C0213,2025-11-23,Mobile App,UPI,Delivered
+O00460,C0141,2025-11-05,Website,UPI,Cancelled
+O00461,C0089,2025-11-15,Website,UPI,Delivered
+O00462,C0103,2025-11-24,Mobile App,COD,Delivered
+O00463,C0235,2025-11-18,Mobile App,UPI,Delivered
+O00464,C0026,2025-11-17,Mobile App,UPI,Delivered
+O00465,C0046,2025-11-20,Website,Card,Delivered
+O00466,C0226,2025-11-18,Mobile App,UPI,Delivered
+O00467,C0187,2025-11-10,Mobile App,UPI,Cancelled
+O00468,C0066,2025-11-02,Mobile App,Card,Delivered
+O00469,C0139,2025-11-12,Mobile App,Card,Delivered
+O00470,C0143,2025-11-05,Website,UPI,Delivered
+O00471,C0059,2025-11-28,Website,Card,Delivered
+O00472,C0076,2025-11-17,Marketplace,COD,Delivered
+O00473,C0191,2025-11-03,Website,UPI,Delivered
+O00474,C0161,2025-11-24,Mobile App,UPI,Delivered
+O00475,C0064,2025-11-01,Website,UPI,Delivered
+O00476,C0170,2025-11-04,Mobile App,UPI,Delivered
+O00477,C0209,2025-11-06,Mobile App,Card,Delivered
+O00478,C0226,2025-11-09,Website,UPI,Delivered
+O00479,C0078,2025-11-27,Mobile App,Card,Delivered
+O00480,C0133,2025-11-16,Mobile App,Wallet,Delivered
+O00481,C0078,2025-11-24,Website,Wallet,Delivered
+O00482,C0030,2025-11-17,Website,Wallet,Delivered
+O00483,C0218,2025-11-21,Mobile App,UPI,Delivered
+O00484,C0016,2025-11-12,Website,Card,Delivered
+O00485,C0064,2025-11-23,Mobile App,UPI,Delivered
+O00486,C0124,2025-11-13,Mobile App,COD,Delivered
+O00487,C0133,2025-11-13,Mobile App,Card,Delivered
+O00488,C0243,2025-11-10,Website,Wallet,Delivered
+O00489,C0101,2025-11-15,Marketplace,UPI,Delivered
+O00490,C0062,2025-11-22,Website,COD,Delivered
+O00491,C0026,2025-11-11,Website,UPI,Delivered
+O00492,C0089,2025-11-15,Marketplace,COD,Delivered
+O00493,C0122,2025-11-15,Website,UPI,Delivered
+O00494,C0007,2025-11-01,Website,UPI,Delivered
+O00495,C0182,2025-11-03,Mobile App,UPI,Delivered
+O00496,C0037,2025-11-22,Marketplace,Card,Delivered
+O00497,C0017,2025-11-03,Website,UPI,Delivered
+O00498,C0060,2025-11-14,Website,Wallet,Delivered
+O00499,C0042,2025-11-18,Mobile App,Card,Returned
+O00500,C0175,2025-11-09,Marketplace,Wallet,Delivered
+O00501,C0073,2025-11-09,Marketplace,Card,Delivered
+O00502,C0036,2025-11-06,Mobile App,Wallet,Delivered
+O00503,C0208,2025-11-13,Website,UPI,Delivered
+O00504,C0090,2025-12-12,Mobile App,UPI,Delivered
+O00505,C0190,2025-12-13,Mobile App,Wallet,Delivered
+O00506,C0162,2025-12-11,Mobile App,Wallet,Delivered
+O00507,C0099,2025-12-11,Mobile App,UPI,Delivered
+O00508,C0157,2025-12-27,Mobile App,Card,Delivered
+O00509,C0200,2025-12-05,Website,Card,Delivered
+O00510,C0059,2025-12-13,Mobile App,Card,Delivered
+O00511,C0161,2025-12-18,Website,Wallet,Delivered
+O00512,C0110,2025-12-19,Mobile App,UPI,Delivered
+O00513,C0129,2025-12-27,Mobile App,Card,Returned
+O00514,C0239,2025-12-11,Mobile App,Card,Delivered
+O00515,C0112,2025-12-04,Mobile App,COD,Delivered
+O00516,C0013,2025-12-05,Mobile App,Card,Delivered
+O00517,C0075,2025-12-22,Mobile App,Card,Returned
+O00518,C0052,2025-12-26,Mobile App,UPI,Returned
+O00519,C0057,2025-12-19,Website,UPI,Delivered
+O00520,C0216,2025-12-10,Website,COD,Delivered
+O00521,C0049,2025-12-14,Mobile App,Card,Delivered
+O00522,C0243,2025-12-13,Website,Card,Delivered
+O00523,C0111,2025-12-07,Marketplace,Card,Delivered
+O00524,C0188,2025-12-24,Website,COD,Delivered
+O00525,C0200,2025-12-08,Website,UPI,Delivered
+O00526,C0196,2025-12-28,Website,UPI,Delivered
+O00527,C0240,2025-12-15,Mobile App,COD,Delivered
+O00528,C0075,2025-12-18,Website,Card,Delivered
+O00529,C0079,2025-12-23,Mobile App,COD,Delivered
+O00530,C0156,2025-12-13,Website,COD,Returned
+O00531,C0142,2025-12-26,Website,Wallet,Delivered
+O00532,C0195,2025-12-02,Website,UPI,Delivered
+O00533,C0231,2025-12-26,Website,Card,Delivered
+O00534,C0148,2025-12-13,Mobile App,UPI,Returned
+O00535,C0201,2025-12-10,Mobile App,Card,Delivered
+O00536,C0245,2025-12-27,Marketplace,UPI,Delivered
+O00537,C0237,2025-12-17,Mobile App,UPI,Delivered
+O00538,C0095,2025-12-06,Website,Wallet,Delivered
+O00539,C0105,2025-12-06,Mobile App,UPI,Returned
+O00540,C0025,2025-12-27,Website,UPI,Delivered
+O00541,C0227,2025-12-11,Mobile App,COD,Cancelled
+O00542,C0142,2025-12-07,Mobile App,Card,Cancelled
+O00543,C0026,2025-12-18,Mobile App,UPI,Delivered
+O00544,C0221,2025-12-17,Website,Card,Cancelled
+O00545,C0146,2025-12-04,Mobile App,COD,Delivered
+O00546,C0106,2025-12-05,Website,Wallet,Cancelled
+O00547,C0116,2025-12-12,Mobile App,UPI,Delivered
+O00548,C0212,2025-12-23,Marketplace,Card,Returned
+O00549,C0191,2025-12-06,Marketplace,COD,Delivered
+O00550,C0174,2025-12-17,Mobile App,Card,Delivered
+O00551,C0217,2025-12-26,Mobile App,Wallet,Delivered
+O00552,C0083,2025-12-14,Website,UPI,Delivered
+O00553,C0133,2025-12-16,Mobile App,Card,Delivered
+O00554,C0073,2025-12-28,Website,Wallet,Delivered
+O00555,C0184,2025-12-01,Website,COD,Delivered
+O00556,C0229,2025-12-21,Website,Card,Delivered
