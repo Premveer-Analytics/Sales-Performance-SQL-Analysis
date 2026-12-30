@@ -6,6 +6,8 @@ An end-to-end SQL analysis of a year of orders for a mid-size Indian online reta
 
 > The dataset is synthetic and was generated for this case study. It is modelled on common Indian e-commerce patterns: UPI-first payments, a festive peak in October and November, and grocery as a low-margin, high-frequency category.
 
+![Preview of key SQL results: KPIs, gross profit by category and margin by discount band](dashboard-preview.svg)
+
 ---
 
 ### 📌 Business problem
