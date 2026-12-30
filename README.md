@@ -107,4 +107,46 @@ erDiagram
 
 ---
 
+### 🧭 Approach
+
+1. **Frame the questions with stakeholders.** Category, finance and CX leads each had one question; these became the 10 queries.
+2. **Model the data once.** A reusable view (`v_order_lines`) joins all four tables and calculates net revenue, cost and margin per order line, so every query uses the same definitions.
+3. **Define the KPIs before querying.** Revenue counts only delivered orders; margin is net revenue minus landed cost; return rate is returned orders over all orders.
+4. **Answer, then recommend.** Each result in this README ends in an action a business owner could take next quarter.
+
+### 📁 Repository structure
+
+| Path | Contents |
+|---|---|
+| `schema.sql` | Table definitions with keys and column notes |
+| `analysis_queries.sql` | Reusable view plus Q1–Q10, each commented with the business question |
+| `data/customers.csv` | 250 customers with city, region and segment |
+| `data/products.csv` | 20 products across 4 categories with price and landed cost |
+| `data/orders.csv` | 556 orders with channel, payment method and status |
+| `data/order_items.csv` | 1,065 order lines with quantity and discount |
+
+### 🧠 SQL techniques used
+
+| Technique | Where |
+|---|---|
+| Views for a single source of truth | `v_order_lines` |
+| CTEs | Monthly trend (Q2), repeat customers (Q9) |
+| Window functions: `LAG`, `RANK`, `SUM() OVER()` | Month-over-month growth, channel ranking, revenue share |
+| Conditional aggregation with `CASE` | Return and cancellation value, discount bands, festive vs rest of year |
+| Multi-table joins | Every query through the view |
+
+### ⚠️ Assumptions and limitations
+
+- The dataset is synthetic, so the findings show the method rather than a real company's results.
+- Landed cost is fixed per product for the year; real costs vary by supplier and season.
+- Returned orders are counted at full value; partial refunds are not modelled.
+
+### 🔜 Next steps
+
+- Add a customer cohort view to track repeat rate by signup month.
+- Build a Power BI page on top of `v_order_lines` so category managers can self-serve.
+- Test the 10% discount cap as an A/B experiment before rolling it out.
+
+---
+
 👤 **Premveer Yadav** · Business Analyst · [LinkedIn](https://www.linkedin.com/in/premveeryadavofficial/)
